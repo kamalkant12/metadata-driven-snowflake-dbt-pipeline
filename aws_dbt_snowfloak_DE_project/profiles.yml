@@ -1,0 +1,13 @@
+aws_dbt_snowfloak_DE_project:
+  outputs:
+    dev:
+      account: BCMXDPG-DW68109
+      database: AIRBNB
+      password: Kamalkantji12!@
+      role: ACCOUNTADMIN
+      schema: bdt_schema
+      threads: 1
+      type: snowflake
+      user: KAMALKANT
+      warehouse: COMPUTE_WH
+  target: dev
