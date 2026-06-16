@@ -19,5 +19,14 @@ clean-targets:         # directories to be removed by `dbt clean`
 
 models:
   aws_dbt_snowfloak_DE_project:
-    example:
-      +materialized: view
+    bronze:
+      +materialized: table
+      +schema: bronze # this is use for create schema as defult schema+broze it looks somethings like this dbt_schema_bronze
+    silver:
+      +materialized: table
+      +schema: silver
+    gold:
+      +materialized: table
+      +schema: gold
+      ephemeral:
+        +materialized: emphemeral

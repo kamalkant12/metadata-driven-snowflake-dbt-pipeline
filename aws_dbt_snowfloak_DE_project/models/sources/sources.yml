@@ -1,0 +1,9 @@
+sources:
+  - name: staging #Good Practice if we use the schema name
+    database: AIRBNB
+    schema: staging
+    tables:
+      - name: listings  # enabled
+      - name: bookings  # not enabled
+      - name: hosts  # not enabled
+      

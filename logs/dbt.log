@@ -31,3 +31,205 @@ Happy modeling!
 [0m10:55:08.384728 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2A4FE3290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2A9F0F2F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2AA11ECF0>]}
 [0m10:55:08.392718 [debug] [MainThread]: Flushing usage events
 [0m10:55:11.532455 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:26:41.608430 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002946A9AB110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002946ACFCA10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002946ACFD610>]}
+
+
+============================== 11:26:41.614965 | 3d56563d-7ca5-41d1-b342-0008e0d6db40 ==============================
+[0m11:26:41.614965 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:26:41.615976 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt init', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:55:33.704495 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CFB293AE70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CFB59D6ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CFB4C20860>]}
+
+
+============================== 12:55:33.767304 | 715f9d09-5f76-4e63-8534-7a6a8abec1f3 ==============================
+[0m12:55:33.767304 [info ] [MainThread]: Running with dbt=1.11.11
+[0m12:55:33.769309 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'invocation_command': 'dbt run --select models/demo', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:55:33.771300 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m12:55:33.772810 [debug] [MainThread]: Command `dbt run` failed at 12:55:33.772810 after 0.47 seconds
+[0m12:55:33.773825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CFB629B410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CFB7807440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002CFB5DF06B0>]}
+[0m12:55:33.774845 [debug] [MainThread]: Flushing usage events
+[0m12:55:35.853368 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:29:22.447051 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9CC50AE70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9CD1CC0B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9CF8D8FB0>]}
+
+
+============================== 15:29:22.456077 | 15a384bb-4c00-4130-9cb5-9ae119cca0cc ==============================
+[0m15:29:22.456077 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:29:22.457077 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run --select models/bronze', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:29:22.459079 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:29:22.461060 [debug] [MainThread]: Command `dbt run` failed at 15:29:22.461060 after 0.33 seconds
+[0m15:29:22.462055 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9CC446F90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9D13F7440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9D13C6000>]}
+[0m15:29:22.463054 [debug] [MainThread]: Flushing usage events
+[0m15:29:24.452610 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:30:41.457188 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002127D41D310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002127D73E1B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002127D25D820>]}
+
+
+============================== 15:30:41.464187 | 8266d01f-5c7c-4c35-9757-4cca0067a880 ==============================
+[0m15:30:41.464187 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:30:41.466194 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run --select models/demo', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:30:41.466194 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:30:41.468064 [debug] [MainThread]: Command `dbt run` failed at 15:30:41.468064 after 0.26 seconds
+[0m15:30:41.469644 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002127CCACA40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002127EC2F0E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002127D3A3410>]}
+[0m15:30:41.469644 [debug] [MainThread]: Flushing usage events
+[0m15:30:43.405197 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:30:50.884629 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000194AC33AEA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000194AF18B110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000194AF18BFE0>]}
+
+
+============================== 15:30:50.892710 | 3e7fc1e2-697f-44fa-9299-10bc16f58da5 ==============================
+[0m15:30:50.892710 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:30:50.894712 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select models/bronze', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:30:50.896706 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:30:50.898716 [debug] [MainThread]: Command `dbt run` failed at 15:30:50.898716 after 0.28 seconds
+[0m15:30:50.899714 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000194AF64B710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000194AC33AEA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000194AF69E0F0>]}
+[0m15:30:50.900715 [debug] [MainThread]: Flushing usage events
+[0m15:30:52.830386 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:11:06.601486 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021533E7AD50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000215371FD730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021537326D80>]}
+
+
+============================== 16:11:06.615010 | e340f4ff-1cea-468e-820f-2b0da2c69c9d ==============================
+[0m16:11:06.615010 [info ] [MainThread]: Running with dbt=1.11.11
+[0m16:11:06.618010 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt run --select models/bronze', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:11:06.619009 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m16:11:06.622017 [debug] [MainThread]: Command `dbt run` failed at 16:11:06.621010 after 0.42 seconds
+[0m16:11:06.623010 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021538D36F60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021536274B30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021537581760>]}
+[0m16:11:06.624009 [debug] [MainThread]: Flushing usage events
+[0m16:11:08.802565 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:05:57.320189 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D8BA808320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D8BA4C8FB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D8BA4CB980>]}
+
+
+============================== 17:05:57.328200 | 8af9d00d-db36-42bd-9074-2c392bda2e10 ==============================
+[0m17:05:57.328200 [info ] [MainThread]: Running with dbt=1.11.11
+[0m17:05:57.329206 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select models/bronze', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:05:57.329206 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:05:57.331205 [debug] [MainThread]: Command `dbt run` failed at 17:05:57.330206 after 0.18 seconds
+[0m17:05:57.331205 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D8BA0CFCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D8BA431C70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D8BA433590>]}
+[0m17:05:57.332205 [debug] [MainThread]: Flushing usage events
+[0m17:05:58.845795 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:06:15.063866 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028763E63410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028763A061E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028763A063F0>]}
+
+
+============================== 17:06:15.068865 | e86c57b9-aec1-476d-80e8-c9284b8b5dae ==============================
+[0m17:06:15.068865 [info ] [MainThread]: Running with dbt=1.11.11
+[0m17:06:15.068865 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run --select models/bronze', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:06:15.069865 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:06:15.070865 [debug] [MainThread]: Command `dbt run` failed at 17:06:15.070865 after 0.14 seconds
+[0m17:06:15.070865 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002876523DC10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028760ED14F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028760ED3170>]}
+[0m17:06:15.071868 [debug] [MainThread]: Flushing usage events
+[0m17:06:16.428506 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:49:29.551714 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 14:49:29.706913 | 50c0f4cd-a0a8-4944-a651-d10b631e0760 ==============================
+[0m14:49:29.706913 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:49:29.708915 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'invocation_command': 'dbt run', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:49:29.709922 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:49:29.712451 [debug] [MainThread]: Command `dbt run` failed at 14:49:29.712451 after 0.50 seconds
+[0m14:49:29.713447 [debug] [MainThread]: Flushing usage events
+[0m11:45:47.504317 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 11:45:47.606562 | 239490bb-111d-44c8-b036-d67d21f113a1 ==============================
+[0m11:45:47.606562 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:45:47.607564 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt compile', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:45:47.608566 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m11:45:47.609568 [debug] [MainThread]: Command `dbt compile` failed at 11:45:47.609568 after 0.19 seconds
+[0m11:45:47.609568 [debug] [MainThread]: Flushing usage events
+[0m15:55:40.616290 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 15:55:40.709095 | 4a2ed79a-6ab6-400c-aedb-275fe14de86b ==============================
+[0m15:55:40.709095 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:55:40.710609 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt compile', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:55:40.710609 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:55:40.711610 [debug] [MainThread]: Command `dbt compile` failed at 15:55:40.711610 after 0.19 seconds
+[0m15:55:40.712608 [debug] [MainThread]: Flushing usage events
+[0m23:50:08.338839 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 23:50:08.483951 | f1b75389-627f-4463-b645-ae45df7f0f56 ==============================
+[0m23:50:08.483951 [info ] [MainThread]: Running with dbt=1.11.11
+[0m23:50:08.540975 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt compile', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:50:08.541987 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:50:08.544382 [debug] [MainThread]: Command `dbt compile` failed at 23:50:08.544382 after 0.39 seconds
+[0m23:50:08.545392 [debug] [MainThread]: Flushing usage events
+[0m13:16:43.484801 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 13:16:43.690674 | b4e9d72a-ea32-47e2-b6d3-fbcfeea1a6aa ==============================
+[0m13:16:43.690674 [info ] [MainThread]: Running with dbt=1.11.11
+[0m13:16:43.693677 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt clean', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:16:43.694674 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:16:43.696675 [debug] [MainThread]: Command `dbt clean` failed at 13:16:43.696675 after 0.48 seconds
+[0m13:16:43.697673 [debug] [MainThread]: Flushing usage events
+[0m16:55:40.419646 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 16:55:40.548526 | 21cfd381-136a-42c3-ab2a-c88d751cb2ad ==============================
+[0m16:55:40.548526 [info ] [MainThread]: Running with dbt=1.11.11
+[0m16:55:40.549525 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt snapshot', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:55:40.549525 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m16:55:40.550529 [debug] [MainThread]: Command `dbt snapshot` failed at 16:55:40.550529 after 0.25 seconds
+[0m16:55:40.551538 [debug] [MainThread]: Flushing usage events
+[0m20:21:16.694972 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 20:21:16.827821 | a16077ba-2cd0-4509-8d39-c603d7211c77 ==============================
+[0m20:21:16.827821 [info ] [MainThread]: Running with dbt=1.11.11
+[0m20:21:16.833326 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\KamalKant\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt clean', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:21:16.833326 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Kamalkant\Snowflake\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:21:16.833326 [debug] [MainThread]: Command `dbt clean` failed at 20:21:16.833326 after 0.35 seconds
+[0m20:21:16.838247 [debug] [MainThread]: Flushing usage events
